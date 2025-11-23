@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/page": "app/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/supervisor/informes/page": "app/dashboard/supervisor/informes/page.js",
+  "/dashboard/supervisor/page": "app/dashboard/supervisor/page.js",
+  "/dashboard/supervisor/insumos/page": "app/dashboard/supervisor/insumos/page.js",
+  "/dashboard/supervisor/residentes/page": "app/dashboard/supervisor/residentes/page.js",
+  "/dashboard/alimentacion/page": "app/dashboard/alimentacion/page.js"
+}
